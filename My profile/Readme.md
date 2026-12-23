@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋 I'm Raezorbill (Gojyuta)</h1>
+<h1 align="center">Hi, I'm Raezorbill (Gojyuta)</h1>
 
 <p align="center">
   Python and Html rookie •  Student •  Creator
@@ -7,20 +7,20 @@
 
 ---
 
-###  About Me 🔻
+###  About Me 
 
-🔹 🧪 Currently learning ***Python basics and Intermidiate challenges***
-🔹 🧰 Trying small coding projects to grow my skills  
-🔹 🌱 Interested in automation, AI & creative coding  
-🔹 🎯 Smartly building my coding streak & consistency
+ Currently learning ***Python basics and Intermidiate challenges***
+ Trying small coding projects to grow my skills  
+ Interested in automation, AI & creative coding  
+ Smartly building my coding streak & consistency
 
 ---
 
-### 🔍 My Focus Right Now 🔻
+### My Focus Right Now 
 
-🔹 ✔ Python syntax, logic building, and patterns  
-🔹 ✔ Git & GitHub basics  
-🔹 ✔ Documenting progress through small projects
+ ✔ Python syntax, logic building, and patterns  
+ ✔ Git & GitHub basics  
+ ✔ Documenting progress through small projects
 
 ---
 
